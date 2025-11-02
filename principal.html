@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Instrumentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Panel de Instrumentos de Navegación</h1>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <label for="instrumento">Seleccionar Instrumento:</label>
+      <select id="instrumento">
+        <option value="Altímetro">Altímetro</option>
+        <option value="Anemómetro">Anemómetro</option>
+        <option value="Horizonte Artificial">Horizonte Artificial</option>
+        <option value="Giroscopio">Giroscopio</option>
+        <option value="Brújula">Brújula</option>
+      </select>
+
+      <label for="medida">Indicar medida:</label>
+      <input type="number" id="medida" placeholder="Ingrese valor...">
+
+      <button id="enviarBtn">Enviar dato</button>
+    </section>
+
+    <section class="historial">
+      <h2>Datos enviados</h2>
+      <table id="tablaDatos">
+        <thead>
+          <tr>
+            <th>Instrumento</th>
+            <th>Medida</th>
+            <th>Fecha y hora</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
